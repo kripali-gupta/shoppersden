@@ -1,0 +1,23 @@
+html body {
+  margin: 0;
+  top:0;
+}
+
+.shopper-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f8f8f8;
+  width: 100%;
+  margin: 0;
+  padding: 0 ;
+  top:0;
+  left:0;
+  right:0;
+  box-sizing: border-box;
+}
+
+.shopper-header h1,
+.shopper-header h2 {
+  margin: 0;
+}

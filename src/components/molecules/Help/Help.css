@@ -1,0 +1,20 @@
+.contact-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  margin-bottom: 10;
+}
+
+.contact-info, .help-info {
+  margin: 30px;
+}
+
+.contact-info h2, .help-info h2 {
+  margin: 10px;
+  color: #333;
+}
+
+.help-info ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
